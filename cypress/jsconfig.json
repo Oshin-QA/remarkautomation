@@ -1,0 +1,21 @@
+// {
+//     "compilerOptions": {
+//         "lib": ["ES6" , "dom"],
+//         "types": ["cypress"]
+//     }
+// }
+
+
+
+{
+  "compilerOptions": {
+    "lib": ["ES6", "dom"],
+    "types": ["cypress"]
+  },
+  "include": [
+    "**/*.js",
+    "cypress/**/*.js",
+    "cypress/support/**/*.js",
+    "cypress/e2e/**/*.js"
+  ]
+}
